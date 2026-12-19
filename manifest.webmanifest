@@ -1,0 +1,18 @@
+{
+  "name": "Tiny Treasures GH",
+  "short_name": "Tiny Treasures",
+  "description": "Baby clothes, toys and beautiful gifts.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff5f7",
+  "theme_color": "#f4b6c2",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
