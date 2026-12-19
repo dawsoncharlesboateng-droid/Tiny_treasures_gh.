@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" role="img" aria-labelledby="title desc">
+<title id="title">Teddy bear and baby party dress gift bundle</title><desc id="desc">A warm pastel illustration of a plush teddy bear and a pink baby party dress with a bow.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8dfe7"/><stop offset="1" stop-color="#fff4e7"/></linearGradient>
+ <linearGradient id="dress" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f7b9ca"/><stop offset="1" stop-color="#d97999"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#9d6578" flood-opacity=".18"/></filter>
+</defs>
+<rect width="800" height="460" rx="32" fill="url(#bg)"/>
+<circle cx="400" cy="218" r="176" fill="#fff" opacity=".38"/>
+<g filter="url(#shadow)" transform="translate(105 42)">
+ <circle cx="170" cy="105" r="55" fill="#b9794f"/><circle cx="126" cy="62" r="30" fill="#b9794f"/><circle cx="214" cy="62" r="30" fill="#b9794f"/><circle cx="126" cy="62" r="15" fill="#e8b49a"/><circle cx="214" cy="62" r="15" fill="#e8b49a"/>
+ <ellipse cx="170" cy="242" rx="86" ry="105" fill="#c88b62"/><ellipse cx="170" cy="136" rx="43" ry="34" fill="#f1d0b6"/><ellipse cx="170" cy="126" rx="9" ry="7" fill="#49342e"/><path d="M158 146 Q170 158 182 146" fill="none" stroke="#805342" stroke-width="5" stroke-linecap="round"/>
+ <ellipse cx="91" cy="230" rx="28" ry="62" transform="rotate(-28 91 230)" fill="#b9794f"/><ellipse cx="249" cy="230" rx="28" ry="62" transform="rotate(28 249 230)" fill="#b9794f"/><ellipse cx="126" cy="334" rx="42" ry="28" fill="#b9794f"/><ellipse cx="214" cy="334" rx="42" ry="28" fill="#b9794f"/>
+ <path d="M153 180 Q170 196 187 180" fill="none" stroke="#e9b9a0" stroke-width="7" stroke-linecap="round"/>
+</g>
+<g filter="url(#shadow)" transform="translate(455 48)">
+ <path d="M105 70 Q150 38 195 70 L220 112 Q260 154 288 335 Q200 380 22 335 Q50 154 80 112Z" fill="url(#dress)" stroke="#c86f8d" stroke-width="5"/>
+ <path d="M105 70 Q150 115 195 70" fill="none" stroke="#fff0f4" stroke-width="8"/>
+ <path d="M80 112 Q150 150 220 112" fill="none" stroke="#fff0f4" stroke-width="6" opacity=".9"/>
+ <path d="M150 130 C120 95 80 125 150 170 C220 125 180 95 150 130Z" fill="#fff0f4" stroke="#d98ba4" stroke-width="4"/>
+ <path d="M53 285 Q150 320 257 285" fill="none" stroke="#fbe1e9" stroke-width="7" stroke-dasharray="8 12"/>
+ <circle cx="150" cy="215" r="8" fill="#fff4f6"/><circle cx="125" cy="245" r="6" fill="#fff4f6"/><circle cx="177" cy="265" r="6" fill="#fff4f6"/>
+</g>
+<text x="400" y="430" text-anchor="middle" font-family="Georgia,serif" font-size="25" fill="#8e4f65">A little bundle of love</text>
+</svg>
